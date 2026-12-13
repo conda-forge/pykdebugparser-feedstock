@@ -1,5 +1,5 @@
 context:
-  version: "1.10.0"
+  version: "1.10.1"
 
 package:
   name: pykdebugparser
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pykdebugparser/pykdebugparser-${{ version }}.tar.gz
-  sha256: d21c95d25e36e53b0a0542233bedfec68adf9e8f170bdf3da992e3837664263e
+  sha256: cf526bb54b0e3d3b9afd1a9bec6e3892a1555c23b5b854048be54075ab524e08
 
 build:
   number: 0
